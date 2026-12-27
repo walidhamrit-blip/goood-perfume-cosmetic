@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr" dir="ltr" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b0908" />
+    <title>Élara — Maison de Beauté | Cosmétiques & parfums d’exception</title>
+    <meta
+      name="description"
+      content="Élara, maison de beauté parisienne depuis 1998 : rouges à lèvres, soins du visage, parfums rares et rituels d’exception. Livraison offerte dès 120 €."
+    />
+    <link rel="preload" as="image" href="images/hero-1.jpg" fetchpriority="high" />
+    <script>
+      // Apply saved appearance / language before first paint (no flash).
+      try {
+        var t = JSON.parse(localStorage.getItem("elara:theme") || '"light"');
+        var l = JSON.parse(localStorage.getItem("elara:lang") || '"fr"');
+        var r = document.documentElement;
+        r.dataset.theme = t === "dark" ? "dark" : "light";
+        r.lang = l === "en" || l === "ar" ? l : "fr";
+        r.dir = r.lang === "ar" ? "rtl" : "ltr";
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
