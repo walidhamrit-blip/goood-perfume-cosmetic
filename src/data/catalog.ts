@@ -225,8 +225,8 @@ export const products: Product[] = [
 export const productById = (id: string) => products.find((p) => p.id === id);
 
 export const heroSlides: { img: string; position: string; tone: "dark" | "light" }[] = [
-  { img: "images/hero-1.jpg", position: "72% 30%", tone: "dark" },
-  { img: "images/hero-2.jpg", position: "68% 50%", tone: "dark" },
+  { img: "images/hero-1.jpg", position: "52% 16%", tone: "dark" },
+  { img: "images/hero-parfum.jpg", position: "78% 40%", tone: "dark" },
   { img: "images/p-perfume.jpg", position: "50% 42%", tone: "dark" },
 ];
 
